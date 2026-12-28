@@ -3,6 +3,13 @@
 All notable changes to *PyQuiver* are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+- Atomic mass unit corrected to the CODATA 2018 value (1.660539E-27 kg; it was
+  1.660468E-27 kg, 4.3e-5 too low). Predicted isotope effects change by about
+  1e-5 (up to about 2e-4 with the Bell correction close to its pole).
+
 ## [1.1.0] - 2026-06-17
 
 First PyPI release of *PyQuiver* as an installable package

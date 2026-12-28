@@ -14,7 +14,7 @@ PHYSICAL_CONSTANTS = {
     'Eh' : 4.359745E-18, # energy of a hartree in units of J = kg m^2/s^2
     'a0' : 5.291772E-11, # bohr radius in m
     'atb': 5.291772E-01, # angstroms per bohr
-    'amu': 1.660468E-27, # atomic mass unit in units kg
+    'amu': 1.660539E-27, # atomic mass unit in units kg (CODATA 2018: 1.66053906660E-27)
     'kB' : 1.380649E-23  # Boltzmann's constant in J/K
 }
     #CM/2.998E10/,EM/1.440E13/,HBC/1.4387/
